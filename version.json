@@ -1,10 +1,10 @@
 {
   "app": "MuseSquad",
-  "versionName": "1.1.4",
-  "versionCode": 114,
-  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.4/MuseSquad-1.1.4-setup.exe",
-  "setupSha256": "1333adde14677ab07af643e6ba083fa0a2f1bf8075dea4704385c98459a03305",
-  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.4/MuseSquad-1.1.4-portable.exe",
-  "portableSha256": "c0db0f2be88293787123e037e119de5caf147ef2984281fca70a938d3c2703e5",
-  "notes": "Baru: VLESS per akun dengan mesin Xray resmi XTLS terbundel (TLS/REALITY, TCP/WS/gRPC/HTTPUpgrade/XHTTP, flow xtls-rprx-vision) lewat SOCKS lokal per akun, status IP keluar dari cek lewat tunnel. Katalog VLESS gratis GitHub diambil langsung saat dibuka (cari/filter, tes ping, pasang ke akun pilihan) — server gratis milik pihak lain, bisa mati sewaktu-waktu, jangan pakai untuk akun utama."
+  "versionName": "1.1.5",
+  "versionCode": 115,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.5/MuseSquad-1.1.5-setup.exe",
+  "setupSha256": "f45dd06ee3d8d587797b580eb0f2dd90a86358ac32ed67a4f79d8017027b3c18",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.5/MuseSquad-1.1.5-portable.exe",
+  "portableSha256": "474a8b64f3900dca5b6ecbbc3363e491c6837ccaf125e44c42b556762294a86f",
+  "notes": "Baru: Talk kirim input nyata (tombol Send muse.ai diklik sungguhan); Cari Server yang Tembus di katalog VLESS (uji tunnel otomatis maks 30 server); Katalog VPN Gratis (WARP sekali klik + penyedia resmi Proton/Windscribe/Privado); VPN WireGuard per akun via wireproxy terbundel tanpa instalasi/admin; tombol Folder Unduhan membuka File Explorer; Cek Token kartu Penggunaan (paket, batas mingguan, token tambahan); tombol Restart halaman per sesi."
 }
