@@ -1,0 +1,10 @@
+{
+  "app": "MuseSquad",
+  "versionName": "1.1.2",
+  "versionCode": 112,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.2/MuseSquad-1.1.2-setup.exe",
+  "setupSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.2/MuseSquad-1.1.2-portable.exe",
+  "portableSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "notes": "Perbaikan tab akun terpotong, tampilan fleksibel laptop/tablet/HP, dan pilihan Cek Pembaruan di Pengaturan."
+}
