@@ -1,10 +1,10 @@
 {
   "app": "MuseSquad",
-  "versionName": "1.1.5",
-  "versionCode": 115,
-  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.5/MuseSquad-1.1.5-setup.exe",
-  "setupSha256": "f45dd06ee3d8d587797b580eb0f2dd90a86358ac32ed67a4f79d8017027b3c18",
-  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.5/MuseSquad-1.1.5-portable.exe",
-  "portableSha256": "474a8b64f3900dca5b6ecbbc3363e491c6837ccaf125e44c42b556762294a86f",
-  "notes": "Baru: Talk kirim input nyata (tombol Send muse.ai diklik sungguhan); Cari Server yang Tembus di katalog VLESS (uji tunnel otomatis maks 30 server); Katalog VPN Gratis (WARP sekali klik + penyedia resmi Proton/Windscribe/Privado); VPN WireGuard per akun via wireproxy terbundel tanpa instalasi/admin; tombol Folder Unduhan membuka File Explorer; Cek Token kartu Penggunaan (paket, batas mingguan, token tambahan); tombol Restart halaman per sesi."
+  "versionName": "1.1.6",
+  "versionCode": 116,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.6/MuseSquad-1.1.6-setup.exe",
+  "setupSha256": "b2c4010919e5a7fd6726af884468956b44b93e9d63b4f7aa7864785348b9adb1",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.6/MuseSquad-1.1.6-portable.exe",
+  "portableSha256": "4278251a57ae2fb4becae978d762661ae24a597528ce1ee149ef7093c1be850a",
+  "notes": "Baru: Zona waktu per sesi akun (tombol Zona Waktu di kartu akun, cari semua zona IANA, Ikuti perangkat untuk melepas, berlaku tab+mesin Talk/cek token akun itu saja — hanya zona yang dibaca halaman web, bukan IP/negara akun); IP per akun di Jaringan/VPN (IP publik tanpa tunnel berdampingan IP lewat VLESS/VPN akun ini + negara + server + waktu cek, tombol Cek IP memeriksa keduanya betulan, otomatis terisi sesudah Hubungkan/Cari Server tembus/WARP, tunnel mati tampil jujur)."
 }
