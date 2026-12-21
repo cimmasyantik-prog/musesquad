@@ -1,10 +1,10 @@
 {
   "app": "MuseSquad",
-  "versionName": "1.1.3",
-  "versionCode": 113,
-  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.3/MuseSquad-1.1.3-setup.exe",
-  "setupSha256": "fc6faf1bbd2c99eac89565fc5ae345da414c3bfcb9e0e18979e186d40abc90df",
-  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.3/MuseSquad-1.1.3-portable.exe",
-  "portableSha256": "36a2de41e9a73fe1b521a9eeb99e67068b44010bea2fcf7e03052c1f4c6027d1",
-  "notes": "Perbaikan mesin balasan Talk/Grup: balasan akun tampil di ruang ngobrol, teks parsial tampil selama menjawab. Autocomplete mention: ketik @ untuk memilih @semua atau nama akun."
+  "versionName": "1.1.4",
+  "versionCode": 114,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.4/MuseSquad-1.1.4-setup.exe",
+  "setupSha256": "1333adde14677ab07af643e6ba083fa0a2f1bf8075dea4704385c98459a03305",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.4/MuseSquad-1.1.4-portable.exe",
+  "portableSha256": "c0db0f2be88293787123e037e119de5caf147ef2984281fca70a938d3c2703e5",
+  "notes": "Baru: VLESS per akun dengan mesin Xray resmi XTLS terbundel (TLS/REALITY, TCP/WS/gRPC/HTTPUpgrade/XHTTP, flow xtls-rprx-vision) lewat SOCKS lokal per akun, status IP keluar dari cek lewat tunnel. Katalog VLESS gratis GitHub diambil langsung saat dibuka (cari/filter, tes ping, pasang ke akun pilihan) — server gratis milik pihak lain, bisa mati sewaktu-waktu, jangan pakai untuk akun utama."
 }
