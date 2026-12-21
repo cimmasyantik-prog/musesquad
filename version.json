@@ -1,10 +1,10 @@
 {
   "app": "MuseSquad",
-  "versionName": "1.1.2",
-  "versionCode": 112,
-  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.2/MuseSquad-1.1.2-setup.exe",
-  "setupSha256": "4db14190528aa9ad749e718c59c8fae1b3f2f8e2c9788ffff398b41d043dac4b",
-  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.2/MuseSquad-1.1.2-portable.exe",
-  "portableSha256": "91e8c81dba50a3e7d94501578d315c618ac8a03eac0fe626948fa432cf7e33f0",
-  "notes": "Perbaikan tab akun terpotong, tampilan fleksibel laptop/tablet/HP, dan pilihan Cek Pembaruan di Pengaturan."
+  "versionName": "1.1.3",
+  "versionCode": 113,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.3/MuseSquad-1.1.3-setup.exe",
+  "setupSha256": "fc6faf1bbd2c99eac89565fc5ae345da414c3bfcb9e0e18979e186d40abc90df",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.3/MuseSquad-1.1.3-portable.exe",
+  "portableSha256": "36a2de41e9a73fe1b521a9eeb99e67068b44010bea2fcf7e03052c1f4c6027d1",
+  "notes": "Perbaikan mesin balasan Talk/Grup: balasan akun tampil di ruang ngobrol, teks parsial tampil selama menjawab. Autocomplete mention: ketik @ untuk memilih @semua atau nama akun."
 }
