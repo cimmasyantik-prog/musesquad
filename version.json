@@ -1,10 +1,10 @@
 {
   "app": "MuseSquad",
-  "versionName": "1.1.7",
-  "versionCode": 117,
-  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.7/MuseSquad-1.1.7-setup.exe",
-  "setupSha256": "4af6ff9aabea0ef23c3e0954c675ff3e37f3a88f681cf890c17169547219b0d5",
-  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.7/MuseSquad-1.1.7-portable.exe",
-  "portableSha256": "d1e21d909963aea242216f2aaf1e65f65717c67826d716fa7295809b5f1ba8ef",
-  "notes": "Baru: Region & Waktu per akun (tombol di kartu akun + Jaringan/VPN, dropdown Region 145 negara bisa dicari + dropdown Zona Waktu IANA terpisah, pilih region otomatis zona+bahasa/locale sesi, zona bisa manual, Ikuti perangkat — hanya bahasa+zona yang dibaca halaman sesi, bukan IP/negara akun); Negara server tampil jelas di kartu+panel IP sesudah VLESS/VPN terhubung + tombol satu ketuk Samakan Region dengan Negara Server (tidak pernah diubah diam-diam); Pengaturan tanpa kolom link pembaruan tampil (manifes tertanam bawaan, kolom di Lanjutan terlipat); sesi habis tanpa popup, status kecil Sesi habis · Login ulang di kartu/tab, login resmi langsung di tab, OTP tetap pengguna."
+  "versionName": "1.1.8",
+  "versionCode": 118,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.8/MuseSquad-1.1.8-setup.exe",
+  "setupSha256": "cbd83864d27c0cb4f4aec01dbd3048e49ec4bfe6bf2bac0afc67dd647c083815",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.8/MuseSquad-1.1.8-portable.exe",
+  "portableSha256": "552085a9e3db3da6ea5e888847ebcc1e5e912782bebcee2c02f97d1f8cb7e554",
+  "notes": "Baru: VLESS dan Region & Waktu sekarang GENERAL — satu konfigurasi VLESS dan satu Region/Zona Waktu berlaku semua sesi, tidak ada pilihan per sesi. Katalog VLESS + Cari Server yang Tembus memasang sebagai VLESS general; proxy semua sesi diarahkan ke SOCKS general saat terhubung, dipulihkan saat putus (WireGuard/WARP tetap per akun). Migrasi otomatis dari setelan per akun lama. Perbaikan unduhan blob/data: nama sangat panjang dipotong (dulu gagal tanpa file), nama reserved Windows diberi awalan, ekstensi dari mime, duplikat benar, window.open(blob/data) dan navigasi blob jadi unduhan, kegagalan tampil jujur. UI dipoles: strip status general, kartu general beraksen, pill status terhubung/negara server, fleksibel laptop/tablet/HP 420px."
 }
