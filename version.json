@@ -1,10 +1,10 @@
 {
   "app": "MuseSquad",
-  "versionName": "1.1.8",
-  "versionCode": 118,
-  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.8/MuseSquad-1.1.8-setup.exe",
-  "setupSha256": "cbd83864d27c0cb4f4aec01dbd3048e49ec4bfe6bf2bac0afc67dd647c083815",
-  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.8/MuseSquad-1.1.8-portable.exe",
-  "portableSha256": "552085a9e3db3da6ea5e888847ebcc1e5e912782bebcee2c02f97d1f8cb7e554",
-  "notes": "Baru: VLESS dan Region & Waktu sekarang GENERAL — satu konfigurasi VLESS dan satu Region/Zona Waktu berlaku semua sesi, tidak ada pilihan per sesi. Katalog VLESS + Cari Server yang Tembus memasang sebagai VLESS general; proxy semua sesi diarahkan ke SOCKS general saat terhubung, dipulihkan saat putus (WireGuard/WARP tetap per akun). Migrasi otomatis dari setelan per akun lama. Perbaikan unduhan blob/data: nama sangat panjang dipotong (dulu gagal tanpa file), nama reserved Windows diberi awalan, ekstensi dari mime, duplikat benar, window.open(blob/data) dan navigasi blob jadi unduhan, kegagalan tampil jujur. UI dipoles: strip status general, kartu general beraksen, pill status terhubung/negara server, fleksibel laptop/tablet/HP 420px."
+  "versionName": "1.2.0",
+  "versionCode": 120,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.2.0/MuseSquad-1.2.0-setup.exe",
+  "setupSha256": "c216f48ebcfe23d4e048c080fbbf9ec9305aa086f7010ee18db458516bc452e2",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.2.0/MuseSquad-1.2.0-portable.exe",
+  "portableSha256": "085c3b4984b7553f3347bfd819a9bef8c93b530edc512db7aaf2eeb57903b4c0",
+  "notes": "UI profesional desain ulang menyeluruh (sidebar laptop, rail tablet, navigasi bawah jendela sempit, beranda kartu akun besar + baris status general bisa diketuk). Otomatisasi Amerika Serikat default menyala: buka aplikasi otomatis cari server VLESS Amerika yang tembus, hubungkan general semua sesi, Region & Waktu ikut Amerika Serikat; bisa dimatikan di Pengaturan, gagal jujur + Coba Lagi. Semua fitur v1.1.8 tetap."
 }
