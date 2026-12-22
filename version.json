@@ -1,10 +1,10 @@
 {
   "app": "MuseSquad",
-  "versionName": "1.1.6",
-  "versionCode": 116,
-  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.6/MuseSquad-1.1.6-setup.exe",
-  "setupSha256": "b2c4010919e5a7fd6726af884468956b44b93e9d63b4f7aa7864785348b9adb1",
-  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.6/MuseSquad-1.1.6-portable.exe",
-  "portableSha256": "4278251a57ae2fb4becae978d762661ae24a597528ce1ee149ef7093c1be850a",
-  "notes": "Baru: Zona waktu per sesi akun (tombol Zona Waktu di kartu akun, cari semua zona IANA, Ikuti perangkat untuk melepas, berlaku tab+mesin Talk/cek token akun itu saja — hanya zona yang dibaca halaman web, bukan IP/negara akun); IP per akun di Jaringan/VPN (IP publik tanpa tunnel berdampingan IP lewat VLESS/VPN akun ini + negara + server + waktu cek, tombol Cek IP memeriksa keduanya betulan, otomatis terisi sesudah Hubungkan/Cari Server tembus/WARP, tunnel mati tampil jujur)."
+  "versionName": "1.1.7",
+  "versionCode": 117,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.7/MuseSquad-1.1.7-setup.exe",
+  "setupSha256": "4af6ff9aabea0ef23c3e0954c675ff3e37f3a88f681cf890c17169547219b0d5",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.1.7/MuseSquad-1.1.7-portable.exe",
+  "portableSha256": "d1e21d909963aea242216f2aaf1e65f65717c67826d716fa7295809b5f1ba8ef",
+  "notes": "Baru: Region & Waktu per akun (tombol di kartu akun + Jaringan/VPN, dropdown Region 145 negara bisa dicari + dropdown Zona Waktu IANA terpisah, pilih region otomatis zona+bahasa/locale sesi, zona bisa manual, Ikuti perangkat — hanya bahasa+zona yang dibaca halaman sesi, bukan IP/negara akun); Negara server tampil jelas di kartu+panel IP sesudah VLESS/VPN terhubung + tombol satu ketuk Samakan Region dengan Negara Server (tidak pernah diubah diam-diam); Pengaturan tanpa kolom link pembaruan tampil (manifes tertanam bawaan, kolom di Lanjutan terlipat); sesi habis tanpa popup, status kecil Sesi habis · Login ulang di kartu/tab, login resmi langsung di tab, OTP tetap pengguna."
 }
