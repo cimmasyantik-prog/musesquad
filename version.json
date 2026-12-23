@@ -1,10 +1,10 @@
 {
   "app": "MuseSquad",
-  "versionName": "1.2.1",
-  "versionCode": 121,
-  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.2.1/MuseSquad-1.2.1-setup.exe",
-  "setupSha256": "973477f45f88fe4e9285d6d90c96ea00a13c8d5b657532336f0a0133c5d9e1ae",
-  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.2.1/MuseSquad-1.2.1-portable.exe",
-  "portableSha256": "89d0f64b254911829261eca57b077cc3681470a8eee4145a1890fb42679103d3",
-  "notes": "Perbaikan kualitas VLESS otomatis: uji kualitas sebelum terima server (latensi + unduh 64 KB + muse.ai lewat tunnel, IP keluar terbukti Amerika Serikat), pilih tercepat dari kandidat, pantau tunnel 45 detik + ganti server otomatis + muat ulang tab, status ms sehat/lambat, semua jelek tunnel diputuskan jelas + WARP cadangan. Semua fitur v1.2.0 tetap."
+  "versionName": "1.2.2",
+  "versionCode": 122,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.2.2/MuseSquad-1.2.2-setup.exe",
+  "setupSha256": "c61335f9f9b1efe20f7d73241bcd13073b0556ff063c026fc76731775b26f2e8",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.2.2/MuseSquad-1.2.2-portable.exe",
+  "portableSha256": "6a8ed96205d29d0b0fee8aacb13e8ce086577a3ed9a168e9a80dcc48308fd536",
+  "notes": "Perbaikan Talk/Grup: kirim 3 tahap otomatis (halaman error Something went wrong diklik Try again lalu muat ulang, anti-dobel), ganti server VLESS otomatis ditunda selama Talk mengirim, balasan bersih sidebar (Connected/scheduled task/riwayat/Search memory) sejak streaming, gagal menyebut penyebab persis + tombol Coba lagi. Tampilan obrolan prioritas: kepala ringkas, area pesan mayoritas jendela, gelembung beravatar+status, composer ringkas Enter kirim. Semua fitur v1.2.1 tetap."
 }
