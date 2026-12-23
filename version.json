@@ -1,10 +1,10 @@
 {
   "app": "MuseSquad",
-  "versionName": "1.2.0",
-  "versionCode": 120,
-  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.2.0/MuseSquad-1.2.0-setup.exe",
-  "setupSha256": "c216f48ebcfe23d4e048c080fbbf9ec9305aa086f7010ee18db458516bc452e2",
-  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.2.0/MuseSquad-1.2.0-portable.exe",
-  "portableSha256": "085c3b4984b7553f3347bfd819a9bef8c93b530edc512db7aaf2eeb57903b4c0",
-  "notes": "UI profesional desain ulang menyeluruh (sidebar laptop, rail tablet, navigasi bawah jendela sempit, beranda kartu akun besar + baris status general bisa diketuk). Otomatisasi Amerika Serikat default menyala: buka aplikasi otomatis cari server VLESS Amerika yang tembus, hubungkan general semua sesi, Region & Waktu ikut Amerika Serikat; bisa dimatikan di Pengaturan, gagal jujur + Coba Lagi. Semua fitur v1.1.8 tetap."
+  "versionName": "1.2.1",
+  "versionCode": 121,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.2.1/MuseSquad-1.2.1-setup.exe",
+  "setupSha256": "973477f45f88fe4e9285d6d90c96ea00a13c8d5b657532336f0a0133c5d9e1ae",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.2.1/MuseSquad-1.2.1-portable.exe",
+  "portableSha256": "89d0f64b254911829261eca57b077cc3681470a8eee4145a1890fb42679103d3",
+  "notes": "Perbaikan kualitas VLESS otomatis: uji kualitas sebelum terima server (latensi + unduh 64 KB + muse.ai lewat tunnel, IP keluar terbukti Amerika Serikat), pilih tercepat dari kandidat, pantau tunnel 45 detik + ganti server otomatis + muat ulang tab, status ms sehat/lambat, semua jelek tunnel diputuskan jelas + WARP cadangan. Semua fitur v1.2.0 tetap."
 }
