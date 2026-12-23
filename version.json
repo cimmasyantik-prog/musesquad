@@ -1,10 +1,10 @@
 {
   "app": "MuseSquad",
-  "versionName": "1.2.2",
-  "versionCode": 122,
-  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.2.2/MuseSquad-1.2.2-setup.exe",
-  "setupSha256": "c61335f9f9b1efe20f7d73241bcd13073b0556ff063c026fc76731775b26f2e8",
-  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.2.2/MuseSquad-1.2.2-portable.exe",
-  "portableSha256": "6a8ed96205d29d0b0fee8aacb13e8ce086577a3ed9a168e9a80dcc48308fd536",
-  "notes": "Perbaikan Talk/Grup: kirim 3 tahap otomatis (halaman error Something went wrong diklik Try again lalu muat ulang, anti-dobel), ganti server VLESS otomatis ditunda selama Talk mengirim, balasan bersih sidebar (Connected/scheduled task/riwayat/Search memory) sejak streaming, gagal menyebut penyebab persis + tombol Coba lagi. Tampilan obrolan prioritas: kepala ringkas, area pesan mayoritas jendela, gelembung beravatar+status, composer ringkas Enter kirim. Semua fitur v1.2.1 tetap."
+  "versionName": "1.2.3",
+  "versionCode": 123,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.2.3/MuseSquad-1.2.3-setup.exe",
+  "setupSha256": "81bd24931e88905f38a553dee997ba1601a4a05a370abf1f07f073c8ca0eddf5",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.2.3/MuseSquad-1.2.3-portable.exe",
+  "portableSha256": "482407050514b5dfbbb5ea3e46552c8ea3c76eb509b472a94b207e5287184f84",
+  "notes": "Tab bar ringkas satu baris tidak bertumpuk: tab kecil titik status + nama, geser horizontal, badge 'habis' klik login ulang, ikon restart tab aktif + menu klik-kanan, Region general satu indikator ringkas di ujung tab bar, status jadi toast. Indikator VLESS global selalu terlihat di dalam sesi: hijau terhubung negara+ms, kuning mencari/lambat, merah terputus + tombol Hubungkan, berubah langsung saat tunnel putus/ganti server. Semua fitur v1.2.2 tetap."
 }
