@@ -1,10 +1,10 @@
 {
   "app": "MuseSquad",
-  "versionName": "1.3.0",
-  "versionCode": 130,
-  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.3.0/MuseSquad-1.3.0-setup.exe",
-  "setupSha256": "fe8595f738c3c0fe7e683b16ae99e4f22fd3816acad30181bda3dfb301a18a46",
-  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.3.0/MuseSquad-1.3.0-portable.exe",
-  "portableSha256": "6cfb985dfd33493a875cac9fd2ac5720c53b0ff5640ab21aa7563e293242c0d1",
-  "notes": "Pindah Sesi: ekspor/impor login antar perangkat lewat berkas .musesession terenkripsi kata sandi (format bersama Windows/Android), tanpa login OTP — berkas setara kunci akun, hapus sesudah pindah. Rantai Tugas antar akun dengan placeholder {{sebelumnya}} diganti balasan langkah sebelumnya, status tiap langkah jujur, bisa berhenti. Transfer Skill ke banyak akun lewat Talk (aplikasi mengirim instruksi, akun tujuan yang menyimpan). Extension Chrome per akun dari folder/.zip/.crx, popup dari tombol Extension di tab bar, katalog resmi Proton VPN + Windscribe (unduh+login sendiri, extension VPN hanya mengubah IP tab akun itu). Semua fitur v1.2.3 tetap."
+  "versionName": "1.3.1",
+  "versionCode": 131,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.3.1/MuseSquad-1.3.1-setup.exe",
+  "setupSha256": "eaaf340d12d59828513ae28bbdc6519e59f0d36a1ffbc1d91603f5aab9c1274c",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.3.1/MuseSquad-1.3.1-portable.exe",
+  "portableSha256": "6562b4316ab13bf85ebdc0c6e5591566ebf49544db54e7e0755c892837d5d041",
+  "notes": "Indikator status jaringan disamakan: satu fungsi statusJaringan() jadi sumber kebenaran tab bar, chip Region, strip beranda, kartu akun, dan layar Jaringan — mencari/menghubungkan semua kuning berdenyut (termasuk saat koneksi lama masih tercatat), terhubung terbukti hijau + negara + ms, terputus/gagal merah. IP/negara lama saat mencari/terputus dilabeli 'terakhir — belum bukti terhubung' dan Samakan Region nonaktif sampai terhubung terbukti. Titik akun di tab jadi cincin biru sesi login (tooltip + legenda di Jaringan), bukan status jaringan. Semua fitur v1.3.0 tetap."
 }
