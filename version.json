@@ -1,10 +1,10 @@
 {
   "app": "MuseSquad",
-  "versionName": "1.3.1",
-  "versionCode": 131,
-  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.3.1/MuseSquad-1.3.1-setup.exe",
-  "setupSha256": "eaaf340d12d59828513ae28bbdc6519e59f0d36a1ffbc1d91603f5aab9c1274c",
-  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.3.1/MuseSquad-1.3.1-portable.exe",
-  "portableSha256": "6562b4316ab13bf85ebdc0c6e5591566ebf49544db54e7e0755c892837d5d041",
-  "notes": "Indikator status jaringan disamakan: satu fungsi statusJaringan() jadi sumber kebenaran tab bar, chip Region, strip beranda, kartu akun, dan layar Jaringan — mencari/menghubungkan semua kuning berdenyut (termasuk saat koneksi lama masih tercatat), terhubung terbukti hijau + negara + ms, terputus/gagal merah. IP/negara lama saat mencari/terputus dilabeli 'terakhir — belum bukti terhubung' dan Samakan Region nonaktif sampai terhubung terbukti. Titik akun di tab jadi cincin biru sesi login (tooltip + legenda di Jaringan), bukan status jaringan. Semua fitur v1.3.0 tetap."
+  "versionName": "1.3.3",
+  "versionCode": 133,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.3.3/MuseSquad-1.3.3-setup.exe",
+  "setupSha256": "8d943e70f4b4ad567b65eeaca0a589eb1d4bc166b15f4d9bb9b0342b4c9a2b92",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.3.3/MuseSquad-1.3.3-portable.exe",
+  "portableSha256": "4a4bd3720225ff174ee5dd94d432652fd20cce05b026270a579120f2b4aefe1f",
+  "notes": "Profil akun disesuaikan profil Muse masing-masing: foto + nama profil asli dibaca dari sesi muse.ai tiap akun (partition terisolasi, cache lokal per akun, segarkan saat sesi dibuka), tampil di kartu akun, tab sesi, avatar/label Talk, dan @mention. Nama edit manual tetap utama, nama profil Muse jadi sublabel bila beda; foto tidak terbaca = huruf awal jujur. Termasuk perbaikan v1.3.2 (Talk gelembung DOM, status VLESS satu sumber, pembaruan unduh SHA-256). VLESS/Region general, Talk @semua, Pindah Sesi/Rantai Tugas/Transfer Skill/Extension tetap."
 }
