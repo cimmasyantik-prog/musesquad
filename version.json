@@ -1,10 +1,10 @@
 {
   "app": "MuseSquad",
-  "versionName": "1.3.4",
-  "versionCode": 134,
-  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.3.4/MuseSquad-1.3.4-setup.exe",
-  "setupSha256": "40ee919370e8855f8793860fda47401fbbfbab78880a03cf758e6ae72eaec106",
-  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.3.4/MuseSquad-1.3.4-portable.exe",
-  "portableSha256": "1a252d29430b6b73092ba4921e37337c84a56758cd4119579f5bfe0caba7932e",
-  "notes": "Edit Akun bisa tambah/ganti foto manual dari berkas (PNG/JPG/WebP/GIF/BMP maks 20 MB) dan hapus foto manual kembali ke foto profil Muse/huruf awal. Foto diperkecil/dikompres JPEG maks 256x256, tersimpan permanen di data lokal per akun (tidak tercampur antar akun/partisi, ikut backup + ekspor/impor sesi), tampil utama di atas foto profil Muse otomatis di kartu daftar akun, tab/ganti sesi, avatar+label Talk, dan @mention. Nama editan manual tetap utama. Kartu akun menyebut sumber foto tampil; segarkan profil otomatis tidak menimpa foto manual. VLESS/Region general, Talk @semua, Pindah Sesi/Rantai Tugas/Transfer Skill/Extension tetap."
+  "versionName": "1.3.5",
+  "versionCode": 135,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.3.5/MuseSquad-1.3.5-setup.exe",
+  "setupSha256": "9bb7be3a37fa31da2d15debf9318b2340c98ecd91d64844431720478f5ed6a24",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.3.5/MuseSquad-1.3.5-portable.exe",
+  "portableSha256": "c717d33b2c694046bc941d99f4a2c37b8cbd48122417d1c838868039e5ce3707",
+  "notes": "Extension di tiap sesi: tombol Extension (ikon puzzle + angka) selalu tampil di tab bar sesi aktif walau 0, menu pasang langsung ke sesi aktif dari folder/.zip/.crx/link Chrome Web Store (CRX resmi diunduh dari Google, ID 32 huruf a-p divalidasi). Katalog Proton VPN + Windscribe bisa Pasang ke akun ini langsung. Aktif/Nonaktif per extension per akun + Salin semua sesi (data/login tetap terpisah per sesi). Halaman sesi dimuat ulang sesudah pasang/toggle/hapus. Tampilan minimalis keseluruhan: datar, kartu tipis, tab bar ringkas satu baris, layar Extension bersih. VLESS/Region general, Talk @semua, Pindah Sesi/Rantai Tugas/Transfer Skill tetap."
 }
