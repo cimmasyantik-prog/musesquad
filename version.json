@@ -1,10 +1,10 @@
 {
   "app": "MuseSquad",
-  "versionName": "1.4.2",
-  "versionCode": 142,
-  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.2/MuseSquad-1.4.2-setup.exe",
-  "setupSha256": "d0df5f396267242dc1d414a94014ae675fe1f7d0db0a568621496782f5d6460e",
-  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.2/MuseSquad-1.4.2-portable.exe",
-  "portableSha256": "23cb303f45f07f81f12a3e3c6fed35146e361b442f00c1a6b0545b932fc74d4b",
-  "notes": "Serahkan ke Muse diperbaiki: balasan membuka modal saran di depan di mana pun Bos berada + badge menu Laptop + saran persisten, status balasan jujur + baca ulang tanpa kirim dobel, cadangan tasklist di laptop berat, jaringan ping jawab tidak divonis putus, pilihan Izinkan dari chat untuk tindakan ringan."
+  "versionName": "1.4.3",
+  "versionCode": 143,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.3/MuseSquad-1.4.3-setup.exe",
+  "setupSha256": "aef31239840922e292e694708df6650b48e6af0d342c3c81bf4b44fa80e1513c",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.3/MuseSquad-1.4.3-portable.exe",
+  "portableSha256": "8757be74eabef7ee948dc68107e4292e678e23003fcb43a03e74428d96fc0fce",
+  "notes": "Perbaikan laporan laptop: System Idle Process tidak lagi dituduh biang laptop berat. tasklist sumber utama proses berkelompok, PowerShell pelengkap CPU% di latar, daftar parsial timeout ditolak, diagnosis jujur bila CPU per proses tidak terbaca. Modal saran, badge, izin dari chat tetap."
 }
