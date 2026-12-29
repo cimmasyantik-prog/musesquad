@@ -1,10 +1,10 @@
 {
   "app": "MuseSquad",
-  "versionName": "1.4.4",
-  "versionCode": 144,
-  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.4/MuseSquad-1.4.4-setup.exe",
-  "setupSha256": "774a15c3bbc54351001e352cbb857a203aa65956c58d7ea68ff51e22ffcf9df3",
-  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.4/MuseSquad-1.4.4-portable.exe",
-  "portableSha256": "fbeb865625b3d2366162e30111c352ab3ae908a9bf3fc37fe1a8a62e061daf75",
-  "notes": "Diagnosis biang CPU: proses teratas CPU berkelompok (dua sampel), CPU total vs jumlah proses, counter kernel System/Registry/Interrupts/DPC, kecepatan CPU vs dasar + core, tanda CPU penuh tanpa aplikasi besar / kecepatan tertahan, kemungkinan terurut bukti di laporan. Status tidak menuduh aplikasi RAM bila biang CPU belum ketemu."
+  "versionName": "1.4.5",
+  "versionCode": 145,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.5/MuseSquad-1.4.5-setup.exe",
+  "setupSha256": "6712b80dfc31e4f0abdcc847b81a705aac64cf55f40aa72c0f24d82e8b88d0c3",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.5/MuseSquad-1.4.5-portable.exe",
+  "portableSha256": "7db19953f711f9c3c14351a683de9ab0ccc0a5569c5c588425e7b9c81c8f3d15",
+  "notes": "Tahan CPU jenuh: pemeriksaan serial satu perintah eksternal, PowerShell gabungan bertahap, cache hasil terakhir berlabel umur, kode sebab kegagalan di laporan, Cek Pembaruan anti-cache."
 }
