@@ -1,10 +1,10 @@
 {
   "app": "MuseSquad",
-  "versionName": "1.4.3",
-  "versionCode": 143,
-  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.3/MuseSquad-1.4.3-setup.exe",
-  "setupSha256": "aef31239840922e292e694708df6650b48e6af0d342c3c81bf4b44fa80e1513c",
-  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.3/MuseSquad-1.4.3-portable.exe",
-  "portableSha256": "8757be74eabef7ee948dc68107e4292e678e23003fcb43a03e74428d96fc0fce",
-  "notes": "Perbaikan laporan laptop: System Idle Process tidak lagi dituduh biang laptop berat. tasklist sumber utama proses berkelompok, PowerShell pelengkap CPU% di latar, daftar parsial timeout ditolak, diagnosis jujur bila CPU per proses tidak terbaca. Modal saran, badge, izin dari chat tetap."
+  "versionName": "1.4.4",
+  "versionCode": 144,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.4/MuseSquad-1.4.4-setup.exe",
+  "setupSha256": "774a15c3bbc54351001e352cbb857a203aa65956c58d7ea68ff51e22ffcf9df3",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.4/MuseSquad-1.4.4-portable.exe",
+  "portableSha256": "fbeb865625b3d2366162e30111c352ab3ae908a9bf3fc37fe1a8a62e061daf75",
+  "notes": "Diagnosis biang CPU: proses teratas CPU berkelompok (dua sampel), CPU total vs jumlah proses, counter kernel System/Registry/Interrupts/DPC, kecepatan CPU vs dasar + core, tanda CPU penuh tanpa aplikasi besar / kecepatan tertahan, kemungkinan terurut bukti di laporan. Status tidak menuduh aplikasi RAM bila biang CPU belum ketemu."
 }
