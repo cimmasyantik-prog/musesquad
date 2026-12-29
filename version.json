@@ -1,10 +1,10 @@
 {
   "app": "MuseSquad",
-  "versionName": "1.4.0",
-  "versionCode": 140,
-  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.0/MuseSquad-1.4.0-setup.exe",
-  "setupSha256": "351ec2dfd8cf0ef6fc5b4bb1e17f253e6d268aa07903af541e7f3b433356476c",
-  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.0/MuseSquad-1.4.0-portable.exe",
-  "portableSha256": "fc28b937c965950524accc2c3256916ff1969d1d6130cb7be62f3c1e80f28a7e",
-  "notes": "Tab Laptop baru: monitor CPU/RAM/disk C:/baterai/uptime + grafik 5 menit, kenapa RAM tinggi (proses berkelompok per aplikasi, tanda lonjakan, diagnosis sederhana), kondisi jaringan (adapter/SSID/IP/gateway/DNS/IP publik/ping/kecepatan/VLESS + diagnosis titik mati), perbaikan katalog tetap hanya sesudah kartu izin Bos per tindakan (tutup proses non-kritis, bersih temp, Recycle Bin, flush DNS+renew, restart adapter, startup on/off, Task Manager/Pengaturan; tanpa shell bebas), log perbaikan lokal, Minta Muse Perbaiki lewat Talk dengan saran katalog tetap izin Bos, deteksi admin + jalankan sebagai Administrator. Minimalis, fitur lain tetap."
+  "versionName": "1.4.1",
+  "versionCode": 141,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.1/MuseSquad-1.4.1-setup.exe",
+  "setupSha256": "9cf16b8ff79acb0ace45d1148f33374446bdc12b9cdcecf446d96c3b7352cf7e",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.1/MuseSquad-1.4.1-portable.exe",
+  "portableSha256": "55f973c584ef6d26a6b0483119266e69519fe7c89a162465a5970c7bb4934862",
+  "notes": "Serahkan ke Muse di tab Laptop: status besar satu kalimat + saklar besar; laporan diagnosis otomatis ke akun Muse pilihan (langsung/berkala 15 menit/lonjakan, anti-spam), diagnosis sederhana + saran Izinkan/Batal per tindakan katalog, laporan susulan sesudah tindakan. Hanya angka kinerja/jaringan, tanpa rahasia."
 }
