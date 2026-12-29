@@ -1,10 +1,10 @@
 {
   "app": "MuseSquad",
-  "versionName": "1.4.1",
-  "versionCode": 141,
-  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.1/MuseSquad-1.4.1-setup.exe",
-  "setupSha256": "9cf16b8ff79acb0ace45d1148f33374446bdc12b9cdcecf446d96c3b7352cf7e",
-  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.1/MuseSquad-1.4.1-portable.exe",
-  "portableSha256": "55f973c584ef6d26a6b0483119266e69519fe7c89a162465a5970c7bb4934862",
-  "notes": "Serahkan ke Muse di tab Laptop: status besar satu kalimat + saklar besar; laporan diagnosis otomatis ke akun Muse pilihan (langsung/berkala 15 menit/lonjakan, anti-spam), diagnosis sederhana + saran Izinkan/Batal per tindakan katalog, laporan susulan sesudah tindakan. Hanya angka kinerja/jaringan, tanpa rahasia."
+  "versionName": "1.4.2",
+  "versionCode": 142,
+  "setupUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.2/MuseSquad-1.4.2-setup.exe",
+  "setupSha256": "d0df5f396267242dc1d414a94014ae675fe1f7d0db0a568621496782f5d6460e",
+  "portableUrl": "https://github.com/cimmasyantik-prog/musesquad/releases/download/v1.4.2/MuseSquad-1.4.2-portable.exe",
+  "portableSha256": "23cb303f45f07f81f12a3e3c6fed35146e361b442f00c1a6b0545b932fc74d4b",
+  "notes": "Serahkan ke Muse diperbaiki: balasan membuka modal saran di depan di mana pun Bos berada + badge menu Laptop + saran persisten, status balasan jujur + baca ulang tanpa kirim dobel, cadangan tasklist di laptop berat, jaringan ping jawab tidak divonis putus, pilihan Izinkan dari chat untuk tindakan ringan."
 }
